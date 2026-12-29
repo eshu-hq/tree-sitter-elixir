@@ -1,3 +1,5 @@
+> **Eshu-HQ Fork Notice:** This repository (`eshu-hq/tree-sitter-elixir`) is a maintained fork of [`elixir-lang/tree-sitter-elixir`](https://github.com/elixir-lang/tree-sitter-elixir) pinned by `eshu-parser` for deterministic Elixir grammar builds. Upstream package paths are intentionally preserved.
+
 # tree-sitter-elixir
 
 [![Test](https://github.com/elixir-lang/tree-sitter-elixir/actions/workflows/test.yml/badge.svg)](https://github.com/elixir-lang/tree-sitter-elixir/actions/workflows/test.yml)
